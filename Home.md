@@ -1,23 +1,23 @@
 # Welcome to Input Sequence plugin wiki
 
-Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own projects:
+Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own project:
 1. Configure **Input Settings**
-2. Create and configure **Input Sequence Asset**
-3. **Input Sequence Asset** nodes
-4. **Input Sequence Event**
+2. Configure **Input Sequence Asset**
+3. Node classes
+4. Configure **Input Sequence Event**
 5. Props on asset and nodes
 
 ## 1. Configure Input Settings
-Plugin is built around Unreal Engine **Input Settings**. At the moment it works with _Actions_ only. Plugin is using _Action Names_ in a very same manner as Unreal Engine _bindings_ do. Go to **Project Settings** and fill _Action Mappings_ for your project on **Input** page:
+Plugin is built around Unreal Engine **Input Settings**. At the moment it works with _Action Mappings_ and float _Axis Mappings_. Plugin is using _Action Names_ and _Axis Names_ in a very same manner as Unreal Engine _bindings_ do. Go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
 
-![01_ProjectSettings_Input](https://user-images.githubusercontent.com/19683396/183248361-8be4b1aa-889b-46d0-bf71-133bc16e74ae.png)
+![InputSettings](https://user-images.githubusercontent.com/19683396/189621186-57dd5e50-bdac-4ac7-923a-6b58b680afdb.png)
 
-## 2. Create and configure Input Sequence Asset
-When Unreal Engine **Input Settings** are configured, it is time to create **Input Sequence Asset**. You can create it either from _Content Browser_ context menu or with _Content Browser_ `+ Add` button. Command can be found under _Misc_ Category:
+## 2. Configure Input Sequence Asset
+When Unreal Engine **Input Settings** are configured, it is time to create **Input Sequence Asset**. You can create it either from _Content Browser_ context menu or with _Content Browser_ `+ Add` button. It can be found under _Misc_ Category:
 
 ![02_ContentBrowser_Add_Misc_Create](https://user-images.githubusercontent.com/19683396/183248763-9ad3c3f1-3577-472d-9c18-8fdb51c0a6b9.png)
 
-**Input Sequence Asset Editor** is based on Unreal Engine **Graph Editor** and most of its features are provided in the same way as other Unreal Engine Graph Tools do:
+**Input Sequence Asset Editor** is based on Unreal Engine **Graph Editor** and most of its features are provided in the same way as in other Unreal Engine Graph Tools:
 * Nodes Creation with context menu
 * Nodes Selection with Mouse Left Button and modifier keys
 * Copy, Paste, Delete, Cut, Duplicate commands around Selection with keyboard
@@ -25,9 +25,9 @@ When Unreal Engine **Input Settings** are configured, it is time to create **Inp
 * Nodes dragging and positioning with Mouse Left Button
 * Pins connection and disconnection with Mouse Left Button and modifier keys
 
-![03_Editor_ContextMenu](https://user-images.githubusercontent.com/19683396/183249366-606b334a-4738-4dcd-b8b4-2ef58eed2f71.png)
+![InputSequenceAssetEditor](https://user-images.githubusercontent.com/19683396/189622247-528a38f6-8b93-4c51-9da4-d60123313e89.png)
 
-## 3. Input Sequence Asset nodes
+## 3. Node classes
 | Node | Description |
 | ---- | ----------- |
 | ![04_Nodes_StartNode](https://user-images.githubusercontent.com/19683396/183249592-f57ce395-3ff3-4f4c-b751-5e8eaca0f34c.png) | **Start node** is root node of **Input Sequence Asset** graph. It denotes an entry point for all logic that is placed here. There is no other responsibilities for this node. **Start node** can not be deleted or copied. |
