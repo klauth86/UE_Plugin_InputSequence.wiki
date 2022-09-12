@@ -7,6 +7,7 @@ Here you can find all basic information about plugin functionality and go throug
 4. Configure **Input Sequence Event**
 5. Reset requests and reset sources
 6. Props on asset and nodes
+7. Example
 
 ## 1. Configure Input Settings
 Plugin is built around Unreal Engine **Input Settings**. At the moment it works with _Action Mappings_ and float _Axis Mappings_. Plugin is using _Action Names_ and _Axis Names_ in a very same manner as Unreal Engine _bindings_ do. Go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
@@ -104,3 +105,6 @@ In common case there can be several reset requests in one moment. For example, i
 * _Enter Event Classes_ - events to call when node is entered (parent node is passed)
 * _Pass Event Classes_ - events to call when node is passed (_Input Action Events_ are matched to node's ones)
 * _Reset Event Classes_ - events to call when node is reset (node is entered and asset is reset)
+
+## 7. Example
+![Example](https://user-images.githubusercontent.com/19683396/189662940-d3554a23-8e21-4f91-93b7-94f906c45378.png)
