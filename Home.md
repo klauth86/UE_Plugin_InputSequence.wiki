@@ -62,9 +62,6 @@ In common case there can be several reset requests in one moment. For example, i
 ## 6. Props on asset and nodes
 ### Props on Asset
 ![Props_Asset](https://user-images.githubusercontent.com/19683396/189642449-621f0ff7-17b7-4c80-bdb6-626c896b0687.png)
-
-
-![06_Props_Asset](https://user-images.githubusercontent.com/19683396/183252388-0ff98354-7031-461b-8474-c5514d1f77ff.png)
 * _Require Precise Match_ - If true, any mismatched input will reset all active nodes of this asset (except overrides and **Axis node**)
 * _Is Reset After Time_ - If true, no actual _Input_ events within configured time interval will reset all active nodes of this asset (except overrides)
 * _Reset After Time_ - set up time interval that will be used
@@ -75,6 +72,30 @@ In common case there can be several reset requests in one moment. For example, i
 ![Props_PressNode](https://user-images.githubusercontent.com/19683396/189643642-7b60437c-8fd4-418a-8654-d8c77b4de2b3.png)
 * _Is Overriding Require Precise Match_ - If true, node will override corresponding asset parameters
 * _Require Precise Match_ - override value
+* _Is Overriding Reset After Time_ - If true, node will override corresponding asset parameters
+* _Is Reset After Time_ - override value
+* _Reset After Time_ - override value
+* _State Object_ - state context _Object_ param, that is provided by node as function call params for events
+* _State Context_ - state context _String_ param, that is provided by node as function call params for events
+* _Enter Event Classes_ - events to call when node is entered (parent node is passed)
+* _Pass Event Classes_ - events to call when node is passed (_Input Action Events_ are matched to node's ones)
+* _Reset Event Classes_ - events to call when node is reset (node is entered and asset is reset)
+
+### Props on **Release node**
+![Props_ReleaseNode](https://user-images.githubusercontent.com/19683396/189644128-1fcbe3fb-e9d0-4a1a-9f07-0eb521784487.png)
+* _Is Overriding Require Precise Match_ - If true, node will override corresponding asset parameters
+* _Require Precise Match_ - override value
+* _Is Overriding Reset After Time_ - If true, node will override corresponding asset parameters
+* _Is Reset After Time_ - override value
+* _Reset After Time_ - override value
+* _State Object_ - state context _Object_ param, that is provided by node as function call params for events
+* _State Context_ - state context _String_ param, that is provided by node as function call params for events
+* _Enter Event Classes_ - events to call when node is entered (parent node is passed)
+* _Pass Event Classes_ - events to call when node is passed (_Input Action Events_ are matched to node's ones)
+* _Reset Event Classes_ - events to call when node is reset (node is entered and asset is reset)
+
+### Props on **Axis node**
+![Props_AxisNode](https://user-images.githubusercontent.com/19683396/189644313-71eeb7ad-9bf6-4bff-ad87-512b5314d0cc.png)
 * _Is Overriding Reset After Time_ - If true, node will override corresponding asset parameters
 * _Is Reset After Time_ - override value
 * _Reset After Time_ - override value
