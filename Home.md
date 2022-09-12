@@ -61,16 +61,23 @@ In common case there can be several reset requests in one moment. For example, i
 
 ## 6. Props on asset and nodes
 ### Props on Asset
+![Props_Asset](https://user-images.githubusercontent.com/19683396/189642449-621f0ff7-17b7-4c80-bdb6-626c896b0687.png)
+
+
 ![06_Props_Asset](https://user-images.githubusercontent.com/19683396/183252388-0ff98354-7031-461b-8474-c5514d1f77ff.png)
-* _Require Precise Match_ - If true, any mismatched input will reset asset to initial state
-* _Is Reset After Time_ - If true, asset will be reset if no any successful steps are made in configured period of time (_Reset After Time _prop)
+* _Require Precise Match_ - If true, any mismatched input will reset all active nodes of this asset (except overrides and **Axis node**)
+* _Is Reset After Time_ - If true, no actual _Input_ events within configured time interval will reset all active nodes of this asset (except overrides)
+* _Reset After Time_ - set up time interval that will be used
 * _Step From States When Game Paused_ - If true, active states will continue to try stepping further even if Game is paused (**Input Sequence Asset** is stepping by _OnInput_ method call)
 * _Tick States When Game Paused_ - If true, active states will continue to tick even if Game is paused (**Input Sequence Asset** is ticking by _OnInput_ method call)
-* _Reset sources_ - added for demonstration purpose
-### Props on nodes (**Press node**, **Release node**)
-![06_Props_Node](https://user-images.githubusercontent.com/19683396/183252391-fa1dcfdc-d623-4a0e-b7f4-06d7c4825707.png)
-* _Is Overriding Require Precise Match_ - If true, node will override it's owning asset parameters
-* _Is Overriding Reset After Time_ - If true, node will override it's owning asset parameters
+
+### Props on **Press node**
+![Props_PressNode](https://user-images.githubusercontent.com/19683396/189643642-7b60437c-8fd4-418a-8654-d8c77b4de2b3.png)
+* _Is Overriding Require Precise Match_ - If true, node will override corresponding asset parameters
+* _Require Precise Match_ - override value
+* _Is Overriding Reset After Time_ - If true, node will override corresponding asset parameters
+* _Is Reset After Time_ - override value
+* _Reset After Time_ - override value
 * _State Object_ - state context _Object_ param, that is provided by node as function call params for events
 * _State Context_ - state context _String_ param, that is provided by node as function call params for events
 * _Enter Event Classes_ - events to call when node is entered (parent node is passed)
