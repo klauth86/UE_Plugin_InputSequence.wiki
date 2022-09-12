@@ -42,6 +42,10 @@ When Unreal Engine **Input Settings** are configured, it is time to create **Inp
 
 **Input Sequence Event** is abstract blueprintable class that is supposed to be parent class for C++ or BP subclasses. There is no need to create instances of this class or its subclasses, because all execution is going through default object. You can use **Input Sequence Event** subclasses on each INPUT NODE when node is entered, passed or reset (see node props). During callback execution you can provide two contexts - STATE context and CALLING context. Every INPUT NODE has one _Object_ prop and one _String_ prop. With them you can define so called STATE context of current INPUT NODE for callbacks (see **Input Sequence Event** _OnExecuteByClass_ method signature). In a very same way object that is using **Input Sequence Asset** (CALLING OBJECT) can pass one _Object_ param and one _String_ param (see **Input Sequence Event** _OnExecuteByClass_ method signature). With them you can define so called CALLING context. STATE context and CALLING context can help you to implement almost any logic that is needed.
 
+To configure logic for created subclass of **Input Sequence Event** simply override _NativeOnExecute_ method in C++ or _OnExecute_ method in BP:
+
+![InputSequenceEvent](https://user-images.githubusercontent.com/19683396/189636205-627898a2-f691-4f63-85b5-2af2ffe19ee9.png)
+
 ## 5. Reset requests and reset sources
 
 **Input Sequence Event** reset means reset of all entered nodes and reset of nodes internal parts. There are several possible ways to reset **Input Sequence Asset**:
