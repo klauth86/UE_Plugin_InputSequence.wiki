@@ -6,7 +6,7 @@ Here you can find all basic information about plugin functionality and go throug
 3. Node classes
 4. Configure **Input Sequence Event**
 5. Reset requests and reset sources
-5. Props on asset and nodes
+6. Props on asset and nodes
 
 ## 1. Configure Input Settings
 Plugin is built around Unreal Engine **Input Settings**. At the moment it works with _Action Mappings_ and float _Axis Mappings_. Plugin is using _Action Names_ and _Axis Names_ in a very same manner as Unreal Engine _bindings_ do. Go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
@@ -47,16 +47,21 @@ To configure logic for created subclass of **Input Sequence Event** simply overr
 ![InputSequenceEvent](https://user-images.githubusercontent.com/19683396/189636205-627898a2-f691-4f63-85b5-2af2ffe19ee9.png)
 
 ## 5. Reset requests and reset sources
+INPUT NODES can be reset for one or several purposes. This reset requests can be EXTERNAL and INTERNAL. 
 
-**Input Sequence Event** reset means reset of all entered nodes and reset of nodes internal parts. There are several possible ways to reset **Input Sequence Asset**:
-* If you are using _Is Reset After Time_ prop then entered node will cause reset if no any progress will be made in configured period of time (_Reset After Time _prop) [reset by node 1]
-* If you are using _Require Precise Match_ prop then entered node will cause reset if unmatched _Input Action Events_ are met [reset by node 2]
-* **Go To Start node** always cause reset [reset by node 3]
-* you can always request reset yourself with _RequestReset_ method of **Input Sequence Asset** [reset by external 1]
+### EXTERNAL
+EXTERNAL reset request is **Input Sequence Asset** _RequestReset_ method call from any external _Actor_ or _Object_.
 
-In one moment there can be more than one sources causing reset. For example, it can be **Go To Start node** reached and _RequestReset_ method called by user at once. To provide each event with this kind of information last function call param is used and it is represented as an array of reset source struct.
+### INTERNAL
+INTERNAL reset request is a call from INPUT NODE itself or due to reaching of **Go To Start node**. Here is full list of INTERNAL reset sources:
 
-## 5. Props on asset and nodes
+* TIMER: INPUT NODE is reset if it has active _Is Reset After Time_ (is true on asset or overriden by node) and no active _Input_ events were received in corresponding time interval
+* MISMATCH: INPUT NODE (except **Axis node**) is reset if it has active _Require Precise Match_ (is true on asset or overriden by node) and mismatched _Input_ events were received
+* GO TO START: when **Go To Start node** is reached it resets all active nodes, that have the same FLN parent as it has
+
+In common case there can be several reset requests in one moment. For example, it can be **Go To Start node** reached and external user reset requested at once. Every call of Input Sequence Asset OnInput method generate information about all reset requests collected for this input processing, so you can pass this kind of information for every callback (see **Input Sequence Event** _OnExecuteByClass_ method signature).
+
+## 6. Props on asset and nodes
 ### Props on Asset
 ![06_Props_Asset](https://user-images.githubusercontent.com/19683396/183252388-0ff98354-7031-461b-8474-c5514d1f77ff.png)
 * _Require Precise Match_ - If true, any mismatched input will reset asset to initial state
