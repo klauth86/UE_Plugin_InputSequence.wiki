@@ -53,8 +53,8 @@ EXTERNAL reset request is **Input Sequence Asset** _RequestReset_ method call fr
 
 INTERNAL reset request is a call from INPUT NODE or **Go To Start node**. Here is full list of INTERNAL reset sources:
 
-* TIMER: INPUT NODE is reset if it has active _Is Reset After Time_ (is true on asset or overriden by node) and no any _Input_ events were received in corresponding time interval
-* MISMATCH: INPUT NODE (except **Axis node**) is reset if it has active _Require Precise Match_ (is true on asset or overriden by node) and mismatched _Input_ events were received
+* TIMER: INPUT NODE is reset if it has active _Is Reset After Time_ (is **true** on asset or overriden by node) and no any _Input_ events were received in corresponding time interval
+* MISMATCH: INPUT NODE (except **Axis node**) is reset if it has active _Require Precise Match_ (is **true** on asset or overriden by node) and mismatched _Input_ events were received
 * GO TO START: when **Go To Start node** is reached it resets all active nodes, that have the same FLN parent as it has
 
 In common case there can be several reset requests in one moment. For example, it can be **Go To Start node** reached and external user reset requested at once. Every call of Input Sequence Asset OnInput method generate information about all reset requests collected for this input processing, so you can pass this kind of information for every callback (see **Input Sequence Event** _OnExecuteByClass_ method signature).
