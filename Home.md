@@ -55,7 +55,7 @@ EXTERNAL reset request is **Input Sequence Asset** _RequestReset_ method call fr
 ### INTERNAL
 INTERNAL reset request is a call from INPUT NODE itself or due to reaching of **Go To Start node**. Here is full list of INTERNAL reset sources:
 
-* TIMER: INPUT NODE is reset if it has active _Is Reset After Time_ (is true on asset or overriden by node) and no active _Input_ events were received in corresponding time interval
+* TIMER: INPUT NODE is reset if it has active _Is Reset After Time_ (is true on asset or overriden by node) and no any _Input_ events were received in corresponding time interval
 * MISMATCH: INPUT NODE (except **Axis node**) is reset if it has active _Require Precise Match_ (is true on asset or overriden by node) and mismatched _Input_ events were received
 * GO TO START: when **Go To Start node** is reached it resets all active nodes, that have the same FLN parent as it has
 
