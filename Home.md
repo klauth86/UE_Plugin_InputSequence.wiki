@@ -57,7 +57,7 @@ INTERNAL reset request is a call from INPUT NODE or **Go To Start node**. Here i
 * MISMATCH: INPUT NODE (except **Axis node**) is reset if it has active _Require Precise Match_ (is **true** on asset or overriden by node) and mismatched _Input_ events were received
 * GO TO START: when **Go To Start node** is reached it resets all active nodes, that have the same FLN parent as it has
 
-In common case there can be several reset requests in one moment. For example, it can be **Go To Start node** reached and external user reset requested at once. Every call of Input Sequence Asset OnInput method generate information about all reset requests collected for this input processing, so you can pass this kind of information for every callback (see **Input Sequence Event** _OnExecuteByClass_ method signature).
+In common case there can be several reset requests in one moment. For example, it can be **Go To Start node** reached and external user reset requested at once. Every call of **Input Sequence Asset** _OnInput_ method generate information about all reset requests collected for this input processing, so you can pass this kind of information for every callback as param (see **Input Sequence Event** _OnExecuteByClass_ method signature).
 
 ## 6. Props on asset and nodes
 ### Props on Asset
