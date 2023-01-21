@@ -1,7 +1,7 @@
 # Welcome to Input Sequence plugin wiki
 
 Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own project:
-1. Configure **Input Settings**
+1. Configure **Input Settings** or add **Enhanced Input** assets
 2. Configure **Input Sequence Asset**
 3. Node classes
 4. Configure **Input Sequence Event**
@@ -9,10 +9,14 @@ Here you can find all basic information about plugin functionality and go throug
 6. Props on asset and nodes
 7. Example
 
-## 1. Configure Input Settings
-Plugin is built around Unreal Engine **Input Settings**. At the moment it works with _Action Mappings_ and float _Axis Mappings_. Plugin is using _Action Names_ and _Axis Names_ in a very same manner as Unreal Engine _bindings_ do. Go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
+## 1. Configure Input Settings or add Enhanced Input assets
+Plugin supports both classic Input with **Input Settings** in Project settings and assets of **Enhanced Input** in Content browser. Main steps and usage stay the same for both inout systems. Plugin is using names to distinguish one Input event from another. Action event is fully defined by its name and event type - Pressed or Released. Axis event is fully defined by its name and current float value.
+
+If you are using Input Settings then go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
 
 ![InputSettings](https://user-images.githubusercontent.com/19683396/189621186-57dd5e50-bdac-4ac7-923a-6b58b680afdb.png)
+
+If you are using **Enhanced Input** then simply create Input Action assets that you want and configure Input Mappings Context with them.
 
 ## 2. Configure Input Sequence Asset
 When Unreal Engine **Input Settings** are configured, it is time to create **Input Sequence Asset**. You can create it either from _Content Browser_ context menu or with _Content Browser_ `+ Add` button. It can be found under _Misc_ Category:
