@@ -10,7 +10,7 @@ Here you can find all basic information about plugin functionality and go throug
 7. Example
 
 ## 1. Configure Input Settings or add Enhanced Input assets
-Plugin supports both classic Input with **Input Settings** in Project settings and assets of **Enhanced Input** in Content browser. Main steps and usage stay the same for both inout systems. Plugin is using names to distinguish one Input event from another. Action event is fully defined by its name and event type - Pressed or Released. Axis event is fully defined by its name and current float value.
+Plugin supports both classic **Input Settings** in Project settings and **Enhanced Input** assets in Content browser . Main steps and basic usage stay the same for both Input systems. Plugin is using names to distinguish one Input event from another. Action event is fully defined by its name and event type - Pressed or Released. Axis event is fully defined by its name and current float value.
 
 If you are using Input Settings then go to **Project Settings** and fill _Action Mappings_ and _Axis Mappings_ for your project on **Input** page:
 
