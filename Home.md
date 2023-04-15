@@ -1,6 +1,4 @@
 # Welcome to Input Sequence plugin wiki
-## Support:
-Feel free to contact us with Discord - https://discord.gg/TjxHxkwzRb
 
 Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own project:
 1. Configure **Input Settings** or add **Enhanced Input** assets
@@ -10,6 +8,8 @@ Here you can find all basic information about plugin functionality and go throug
 5. Reset requests and reset sources
 6. Props on asset and nodes
 7. Example
+
+Feel free to contact us with Discord - https://discord.gg/TjxHxkwzRb
 
 ## 1. Configure Input Settings or add Enhanced Input assets
 Plugin supports both classic **Input Settings** in Project settings and **Enhanced Input** assets in Content browser . Main steps and basic usage stay the same for both Input systems. Plugin is using names to distinguish one Input event from another. Action event is fully defined by its name and event type - Pressed or Released. Axis event is fully defined by its name and current float value.
