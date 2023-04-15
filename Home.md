@@ -1,5 +1,4 @@
 # Welcome to Input Sequence plugin wiki
-
 Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own project:
 1. Configure **Input Settings** or add **Enhanced Input** assets
 2. Configure **Input Sequence Asset**
