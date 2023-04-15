@@ -1,5 +1,6 @@
 # Welcome to Input Sequence plugin wiki
-Support: https://discord.gg/TjxHxkwzRb
+##Support:
+Feel free to contact us with Discord - https://discord.gg/TjxHxkwzRb
 
 Here you can find all basic information about plugin functionality and go through all steps to configure and use it in your own project:
 1. Configure **Input Settings** or add **Enhanced Input** assets
