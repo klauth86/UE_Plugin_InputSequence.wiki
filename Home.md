@@ -8,7 +8,7 @@ Here you can find all basic information about plugin functionality and go throug
 6. Props on asset and nodes
 7. Example
 
-Feel free to contact:
+Feel free to contact us:
 * Support via Discord - https://discord.gg/TjxHxkwzRb
 * Donate to project: paypal.me/ArturKhairullin
 
