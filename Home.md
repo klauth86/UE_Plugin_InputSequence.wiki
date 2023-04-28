@@ -10,6 +10,7 @@ Here you can find all basic information about plugin functionality and go throug
 
 Feel free to contact!
 Support via Discord - https://discord.gg/TjxHxkwzRb
+
 Donate to project: paypal.me/ArturKhairullin
 
 ## 1. Configure Input Settings or add Enhanced Input assets
