@@ -10,7 +10,7 @@ Here you can find all basic information about plugin functionality and go throug
 
 Feel free to contact us:
 * Support via Discord - https://discord.gg/TjxHxkwzRb
-* Donate to project: paypal.me/ArturKhairullin
+* Donate to project - paypal.me/ArturKhairullin
 
 ## 1. Configure Input Settings or add Enhanced Input assets
 Plugin supports both classic **Input Settings** in Project settings and **Enhanced Input** assets in Content browser . Main steps and basic usage stay the same for both Input systems. Plugin is using names to distinguish one Input event from another. Action event is fully defined by its name and event type - Pressed or Released. Axis event is fully defined by its name and current float value.
